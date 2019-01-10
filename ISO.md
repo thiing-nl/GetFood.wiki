@@ -1,11 +1,11 @@
-# Onderhoudbaarheid
-## Modulariteit
-## Herbruikbaarheid
-## Analyseerbaarheid
-## Wijzigbaarheid
-## Testbaarheid
+## Onderhoudbaarheid
+### Modulariteit
+### Herbruikbaarheid
+### Analyseerbaarheid
+### Wijzigbaarheid
+### Testbaarheid
 
-# Overdraagbaarheid
-## Aanpasbaarheid
-## Installeerbaarheid
-## Vervangbaarheid
+## Overdraagbaarheid
+### Aanpasbaarheid
+### Installeerbaarheid
+### Vervangbaarheid
