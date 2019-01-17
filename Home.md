@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Pegasus-IT/GetFood/blob/master/docs/images/GetFood%20Logo%20-%20Black.png">
+  <img src="https://github.com/Pegasus-IT/GetFood/blob/develop/docs/images/GetFood%20Logo%20-%20Black.png?raw=true">
 </p>
 
 # What is GetFood?
