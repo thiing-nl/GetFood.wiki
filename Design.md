@@ -1,5 +1,6 @@
 ![](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/design/GetFood%20Login.png?raw=true)
 ![](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/design/GetFood%20Register.png?raw=true)
+![](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/design/GetFood%20First%20Signin.png?raw=true)
 ![](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/design/GetFood%20Homepage.png?raw=true)
 ![](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/design/GetFood%20Menu.png?raw=true)
 ![](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/design/GetFood%20List.png?raw=true)
