@@ -1,6 +1,6 @@
 ***
 
 
-This project was commissioned for Avans.
+Dit project is gemaakt voor het Avans.
 
-GetFood is made by [Bart van Vliet](https://github.com/Kapulara) and [Wesley van der Kop](https://wesleyvanderkop.nl).
+GetFood is gemaakt door [Bart van Vliet](https://github.com/Kapulara) en [Wesley van der Kop](https://wesleyvanderkop.nl).
