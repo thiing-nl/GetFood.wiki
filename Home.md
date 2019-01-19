@@ -2,10 +2,8 @@
   <img src="https://github.com/Pegasus-IT/GetFood/blob/develop/docs/images/GetFood%20Logo%20-%20Black.png?raw=true">
 </p>
 
-# What is GetFood?
+# Wat is GetFood?
 
-GetFood is your easy and modern shopping list, that you can share with your family members. Stop using the good old paper ones and start using GetFood. 
+GetFood is jou makkelijke en moderne boodschappenlijstje dat je op elk moment met je family kan delen. Hou op met het gebruiken van ouderwetse papiertjes en begin met het gebruiken van GetFood.
 
-With GetFood you can also easily scan product barcodes and add them to your shopping list.
-
-You don't need to have a connection to use GetFood only if you want to sync your shopping list with your family members.
+Met GetFood kan je ook gemakkelijk producten scannen die thuis op zijn geraakt zodat je ze meteen in je boodschappenlijstje hebt staan.
