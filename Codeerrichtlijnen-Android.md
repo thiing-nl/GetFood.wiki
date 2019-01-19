@@ -1,3 +1,5 @@
+> Dit onderdeel word in het engels beschreven
+
 # 1. Project guidelines Android
 
 ## 1.1 Project structure
