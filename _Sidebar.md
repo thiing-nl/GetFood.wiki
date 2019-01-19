@@ -7,7 +7,7 @@
   * [Design Patterns](https://github.com/Pegasus-IT/GetFood/wiki/Design-Patterns)
   * [ISO 25010](https://github.com/Pegasus-IT/GetFood/wiki/ISO-25010)
 * Ontwerp
-  * [Use Case Diagram] ()
+  * Use Case Diagram
   * [Wireframes](https://github.com/Pegasus-IT/GetFood/wiki/Wireframes)
   * [Design](https://github.com/Pegasus-IT/GetFood/wiki/Design)
  
