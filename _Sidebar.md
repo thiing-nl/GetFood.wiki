@@ -10,4 +10,6 @@
   * Use Case Diagram
   * [Wireframes](https://github.com/Pegasus-IT/GetFood/wiki/Wireframes)
   * [Design](https://github.com/Pegasus-IT/GetFood/wiki/Design)
+* Klassendiagram ?
+* Packagediagram ?
  
