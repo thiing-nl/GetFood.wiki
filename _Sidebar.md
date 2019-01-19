@@ -3,6 +3,8 @@
 * [Home](https://github.com/Pegasus-IT/GetFood/wiki)
 * Richtlijnen
   * [Android](https://github.com/Pegasus-IT/GetFood/wiki/Codeerrichtlijnen-Android)
+  * [API](https://github.com/Pegasus-IT/GetFood/wiki/Codeerrichtlijnen-Android)
+  * [Design Patterns](https://github.com/Pegasus-IT/GetFood/wiki/Design-Patterns)
   * [ISO 25010](https://github.com/Pegasus-IT/GetFood/wiki/ISO-25010)
 * Ontwerp
   * Wireframes
