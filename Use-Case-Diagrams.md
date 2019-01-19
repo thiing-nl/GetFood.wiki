@@ -1,0 +1,1 @@
+![](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/diagrams/GetFood%20-%20Use%20Case%20Diagram%20Login.png?raw=true)
