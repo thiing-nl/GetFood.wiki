@@ -1,4 +1,4 @@
-> Dit onderdeel word in het engels beschreven
+> Dit onderdeel word in het engels beschreven, en de bron voor dit onderdeel komt van [deze](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md) GitHub.
 
 # 1. Project guidelines Android
 
