@@ -18,7 +18,7 @@ De view is een passieve interface die gegevens weergeeft (het model) en gebruike
 De Presenter reageert op het model en de view. Het haalt gegevens op uit repositories (het model) en formatteert het voor de weergave in de view.
 
 ### API - MVCS
-MVCS ( Model View Controller Service )
+Bij de API hebben we gekozen voor MVCS ( Model View Controller Service ).
 
 Binnen dit ontwerpprincipe werkt de applicatie als volgt:
 
