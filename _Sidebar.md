@@ -11,6 +11,7 @@
   * [Use Case Diagrams](https://github.com/Pegasus-IT/GetFood/wiki/Use-Case-Diagrams)
   * [Wireframes](https://github.com/Pegasus-IT/GetFood/wiki/Wireframes)
   * [Design](https://github.com/Pegasus-IT/GetFood/wiki/Design)
+* [Highlights & Lowlights](https://github.com/Pegasus-IT/GetFood/wiki/Highlights-&-Lowlights)
 * Klassendiagram ?
 * Packagediagram ?
  
