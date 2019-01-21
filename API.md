@@ -45,3 +45,10 @@ Onze API documentatie kunt u hier vinden: [GetFood API](https://api.getfood.io/a
 Doordat wij het belangrijk vonden om snel dingen te testen en ontwikkelen hebben wij gebruik gemaakt van CircleCI. Dit is een service die een configuratie bestand pakt en stappen gaat doorlopen om te testen of de applicatie nog werkt, en mocht de API door de tests heen komen hij automatisch een deploy doet naar alle servers die wij hebben.
 
 > Continuous Integration (CI) is a development practice that requires developers to integrate code into a shared repository several times a day. Each check-in is then verified by an automated build, allowing teams to detect problems early.
+
+### Workflow
+![](https://raw.githubusercontent.com/Pegasus-IT/GetFood/develop/docs/circleci/workflow.png)
+### Build
+![](https://raw.githubusercontent.com/Pegasus-IT/GetFood/develop/docs/circleci/build.png)
+### Deploy
+![](https://raw.githubusercontent.com/Pegasus-IT/GetFood/develop/docs/circleci/deploy.png)
