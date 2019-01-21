@@ -24,8 +24,28 @@ Binnen dit ontwerpprincipe werkt de applicatie als volgt:
 
 **Model**
 
+Met het model (of data model of gegevensmodel) wordt beschreven hoe de gegevens in de API gestructureerd zijn. Dit zijn bijvoorbeeld de gebruikers, familie of lijsten. 
+
 **View**
+
+(!!! Niet gebruikt aangezien we een API hebben ontwikkeld !!!)
+Presenteert de data aan de gebruiker, de view weet hoe hij bij de informatie van het model komt. Maar hij weet niet hoe hij de data moet aanpassen.
 
 **Controller**
 
+De controller is waar de requests binnenkomen. Deze roept vervolgens de service aan om bepaalde acties uit te voeren bijvoorbeeld: 
+
+```
+GET /users --> this.userService.find()
+^^^^^^^^^^     ^^^^^^^^^^^^^^^^^^^^^^^
+De API call    |
+               Het aanroepen van de service
+```
+
 **Service**
+
+De service is waar alles samenkomt, hierin worden alle acties gedaan. 
+
+Bijvoorbeeld: Gebruiker aanmaken (UserController -> **UserService** -> UserModel)
+
+De service dient hierin als tussenlaag tussen de controller en het model. In deze service word gebruik gemaakt van  de modellen om nieuwe dingen aan te maken, instanties van het model te vinden en/of alle resultaten op te halen.
