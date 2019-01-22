@@ -10,7 +10,7 @@ Ook word er goed aan de code richtlijnen gehouden zodat alles netjes in lijn bli
 
 ## 1.1 Project structure
 
-For the Project structure we are going to use MVVM ( Model View View Model) an example for this can be found [here](https://medium.com/@husayn.hakeem/android-by-example-mvvm-data-binding-introduction-part-1-6a7a5f388bf7).
+Look at the [design pattern page](https://github.com/Pegasus-IT/GetFood/wiki/Design-Patterns#android-applicatie---mvp).
 
 ## 1.2 File naming
 
