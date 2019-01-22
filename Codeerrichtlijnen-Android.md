@@ -2,6 +2,7 @@
 
 De android applicatie is helemaal ontwikkeld in [android studio](https://developer.android.com/studio/) voor programmeertaal is java gebruikt en XML voor de markup. Verder hebben wij gewerkt in versie 3.3 van android studio dit is belangrijk wanneer je het project zelf wilt opstarten.
 
+Ook word er goed aan de code richtlijnen gehouden zodat alles netjes in lijn blijft met elkaar.
 
 > Het volgende onderdeel word in het engels beschreven, en de bron voor dit onderdeel komt van [deze](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md) GitHub.
 
