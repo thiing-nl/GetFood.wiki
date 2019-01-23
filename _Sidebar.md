@@ -12,6 +12,5 @@
   * [Wireframes](https://github.com/Pegasus-IT/GetFood/wiki/Wireframes)
   * [Design](https://github.com/Pegasus-IT/GetFood/wiki/Design)
 * [Highlights & Lowlights](https://github.com/Pegasus-IT/GetFood/wiki/Highlights-&-Lowlights)
-* Klassendiagram ?
-* Packagediagram ?
+* [Package diagram](https://github.com/Pegasus-IT/GetFood/blob/develop/docs/diagrams/GetFood%20-%20Package%20Diagram.png?raw=true)
  
