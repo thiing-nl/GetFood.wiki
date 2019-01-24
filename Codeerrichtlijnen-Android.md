@@ -4,6 +4,8 @@ De android applicatie is helemaal ontwikkeld in [android studio](https://develop
 
 Ook word er goed aan de code richtlijnen gehouden zodat alles netjes in lijn blijft met elkaar.
 
+De documentatie van de code is [hier](https://pegasus-it.github.io/GetFood/) te vinden.
+
 > Het volgende onderdeel word in het engels beschreven, en de bron voor dit onderdeel komt van [deze](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md) GitHub.
 
 # 1. Project guidelines Android
