@@ -1,7 +1,7 @@
 # GetFood
 
 * [Home](https://github.com/Pegasus-IT/GetFood/wiki)
-* [GetFood Starten](https://github.com/Pegasus-IT/GetFood/wiki/GetFood-Starten)
+* [Starten](https://github.com/Pegasus-IT/GetFood/wiki/Starten)
 * Richtlijnen
   * [Android](https://github.com/Pegasus-IT/GetFood/wiki/Codeerrichtlijnen-Android)
   * [API](https://github.com/Pegasus-IT/GetFood/wiki/API)
